@@ -58,5 +58,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ inputs.release || github.ref_name }}
         run: |
+          gh release delete "$TAG" --cleanup-tag --yes || true
           gh release create "$TAG" --target "$GITHUB_SHA" --title "$TAG" --generate-notes \
             dist/witcher3-ua.zip dist/tools/w3ua-extract.exe dist/tools/w3ua-extract
