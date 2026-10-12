@@ -1,0 +1,9 @@
+*.w3strings binary
+*.bundle binary
+*.store binary
+*.subs binary
+*.bin binary
+*.part1 binary
+*.part2 binary
+*.go text eol=lf
+*.sh text eol=lf

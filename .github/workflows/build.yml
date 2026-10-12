@@ -1,0 +1,62 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      release:
+        description: "Release version, e.g. v1.1 (empty = build only)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+
+      - name: Test
+        run: |
+          go vet ./...
+          go test ./...
+
+      - name: Build
+        env:
+          CGO_ENABLED: "0"
+        run: |
+          mkdir -p dist/witcher3-ua dist/tools
+          GOOS=windows GOARCH=amd64 go build -trimpath -ldflags "-s -w" -o dist/witcher3-ua/patcher.exe ./cmd/patcher
+          GOOS=linux   GOARCH=amd64 go build -trimpath -ldflags "-s -w" -o dist/witcher3-ua/patcher     ./cmd/patcher
+          GOOS=windows GOARCH=amd64 go build -trimpath -ldflags "-s -w" -o dist/tools/w3ua-extract.exe  ./cmd/extract
+          GOOS=linux   GOARCH=amd64 go build -trimpath -ldflags "-s -w" -o dist/tools/w3ua-extract      ./cmd/extract
+          cp -r _witcher3_ua dist/witcher3-ua/
+          cd dist/witcher3-ua && zip -r -9 ../witcher3-ua.zip .
+
+      - uses: actions/upload-artifact@v5
+        with:
+          name: witcher3-ua
+          path: dist/witcher3-ua/
+
+      - uses: actions/upload-artifact@v5
+        with:
+          name: w3ua-extract
+          path: dist/tools/
+
+      - name: Release
+        if: startsWith(github.ref, 'refs/tags/v') || inputs.release != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.release || github.ref_name }}
+        run: |
+          gh release create "$TAG" --target "$GITHUB_SHA" --title "$TAG" --generate-notes \
+            dist/witcher3-ua.zip dist/tools/w3ua-extract.exe dist/tools/w3ua-extract

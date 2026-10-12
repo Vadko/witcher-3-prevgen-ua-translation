@@ -1,0 +1,8 @@
+/dist/
+/patcher
+/patcher.exe
+/w3ua-extract
+/w3ua-extract.exe
+__pycache__/
+*.pyc
+_witcher3_ua/payload/logo_ua.usm

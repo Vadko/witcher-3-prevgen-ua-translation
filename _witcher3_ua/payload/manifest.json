@@ -1,0 +1,354 @@
+{
+ "prevgen": {
+  "files": [
+   {
+    "path": "DLC/DLC1/content/en.w3strings",
+    "orig_md5": "db3689cca94019720539928ce2cd4245",
+    "new_md5": "dc2c599634587695e02cf0b3ea7ae326"
+   },
+   {
+    "path": "DLC/DLC10/content/en.w3strings",
+    "orig_md5": "61e115c78c9db0d62645e461a4c231fd",
+    "new_md5": "b1005f3f5e67795fddb4cbe3d1a9a783"
+   },
+   {
+    "path": "DLC/DLC11/content/en.w3strings",
+    "orig_md5": "3fa423c20583e9e656a4cc7013f834ac",
+    "new_md5": "ea9ce728806e8b63ac735a8cecca0793"
+   },
+   {
+    "path": "DLC/DLC12/content/en.w3strings",
+    "orig_md5": "79f931104085306130a15b5ecf6facf9",
+    "new_md5": "1e699d66ef2a09b996ed1a5ec9c50dc0"
+   },
+   {
+    "path": "DLC/DLC13/content/en.w3strings",
+    "orig_md5": "562f97737729692c8771628980193919",
+    "new_md5": "403eaf0a1c16a86f16039886f73a44f7"
+   },
+   {
+    "path": "DLC/DLC14/content/en.w3strings",
+    "orig_md5": "e596545a782cbe651532e0bd6440958a",
+    "new_md5": "9b30d0cfab197c9c167d697778606ec4"
+   },
+   {
+    "path": "DLC/DLC15/content/en.w3strings",
+    "orig_md5": "809fbe241f1091743cc6a62984fa6a9e",
+    "new_md5": "6139d3b588b8aa20a1c9b73f004bce54"
+   },
+   {
+    "path": "DLC/DLC16/content/en.w3strings",
+    "orig_md5": "e01d731b57bde19fb96ad6f64e6d8bbf",
+    "new_md5": "116334579b33110cb38d5da1616f5fbf"
+   },
+   {
+    "path": "DLC/DLC2/content/en.w3strings",
+    "orig_md5": "5d28ba7fa57635a30d2ee7bc89ab0c10",
+    "new_md5": "a818e39cf7b4bbc3b1d649f17ac8609b"
+   },
+   {
+    "path": "DLC/DLC3/content/en.w3strings",
+    "orig_md5": "5e83b135ef6adba99e2d7b8219ed9620",
+    "new_md5": "3f66ec94c31b9f6f65d05653ecc1ff2d"
+   },
+   {
+    "path": "DLC/DLC4/content/en.w3strings",
+    "orig_md5": "d3966b1fe7bcd2dc6e98c8837a1a6474",
+    "new_md5": "84e5412509de9aae8c022066630c8207"
+   },
+   {
+    "path": "DLC/DLC5/content/en.w3strings",
+    "orig_md5": "fe248c8af73f53dbead32bc1218bae64",
+    "new_md5": "8d8cab7cb19c26c020240fea81522dfd"
+   },
+   {
+    "path": "DLC/DLC6/content/en.w3strings",
+    "orig_md5": "c1343c07a31c47b416a03ebfda2925fc",
+    "new_md5": "15c7808564b864c467c2e935611e8ffa"
+   },
+   {
+    "path": "DLC/DLC7/content/en.w3strings",
+    "orig_md5": "b24099d8477809cdf05010ea212d0848",
+    "new_md5": "e37a07b81fc6114a3148400c7834afa0"
+   },
+   {
+    "path": "DLC/DLC8/content/en.w3strings",
+    "orig_md5": "c102739a089b61976ff86faed9522999",
+    "new_md5": "a3e3fb61c52a7e17b1847617a768406d"
+   },
+   {
+    "path": "DLC/DLC9/content/en.w3strings",
+    "orig_md5": "8f0ec22e6295576ff5e38605f8296c9d",
+    "new_md5": "ad92634c7383c07a69e4f568ede05644"
+   },
+   {
+    "path": "DLC/bob/content/en.w3strings",
+    "orig_md5": "1da533a44523fd2a25a046bd18928607",
+    "new_md5": "7899b578eaa1ac549ae2caa7fd356524"
+   },
+   {
+    "path": "DLC/ep1/content/en.w3strings",
+    "orig_md5": "c1d330cbb4080cc96b277869012a0bba",
+    "new_md5": "9e981558a9854b068453b64bd97bed40"
+   },
+   {
+    "path": "content/content0/en.w3strings",
+    "orig_md5": "7ec5cb597a520457f4b8390193daa38d",
+    "new_md5": "a88b2a6545e9b8e3a6543b2dadff3e89"
+   },
+   {
+    "path": "content/content1/en.w3strings",
+    "orig_md5": "54e9cff2e7ff1580286bd0010454bc18",
+    "new_md5": "a5fe85e51ef5958a3500e6a1485fd2f7"
+   },
+   {
+    "path": "content/content10/en.w3strings",
+    "orig_md5": "d0e509b243462a33b56e543fabd1f486",
+    "new_md5": "a5d0025050ab4f0458376638b3ad216d"
+   },
+   {
+    "path": "content/content11/en.w3strings",
+    "orig_md5": "b78ab54657374f3003a53de9fab2eb59",
+    "new_md5": "20832c17ec89a07e0249b8ff024f2ef3"
+   },
+   {
+    "path": "content/content12/en.w3strings",
+    "orig_md5": "43c2ac01d17f0c84ebe30cb9bd568c65",
+    "new_md5": "d6f49a7d45499875137d09b10372e6a2"
+   },
+   {
+    "path": "content/content2/en.w3strings",
+    "orig_md5": "d3799e7ad9ffb7e7e4c5671fcc9e0747",
+    "new_md5": "a989272d91c963b31286ac5b3cea9765"
+   },
+   {
+    "path": "content/content3/en.w3strings",
+    "orig_md5": "1aef64539d912ebd775cb22d732e6e3e",
+    "new_md5": "1ef066e2a950f5734bf2070d2586a1be"
+   },
+   {
+    "path": "content/content4/en.w3strings",
+    "orig_md5": "baecc1ab7ae777344dc04be5c9fa037a",
+    "new_md5": "a71ec62dd8e92e20e8363ba7069304aa"
+   },
+   {
+    "path": "content/content5/en.w3strings",
+    "orig_md5": "0aba35ef2532c665e0666d3387c112f5",
+    "new_md5": "6ae2a53d2463d12d32ca195fb6a0910f"
+   },
+   {
+    "path": "content/content6/en.w3strings",
+    "orig_md5": "b3a9523222b54a1c21536b6fb63ffd18",
+    "new_md5": "0a7a09a73e57ae9662095bb661203b85"
+   },
+   {
+    "path": "content/content7/en.w3strings",
+    "orig_md5": "88c4516dd704eefc73b768682d971ec8",
+    "new_md5": "47bdf8f83641e9c81b7d2833365f24ed"
+   },
+   {
+    "path": "content/content8/en.w3strings",
+    "orig_md5": "9ee930a291be05ee752f1b2a3c6a47dd",
+    "new_md5": "3eec80936cfd3669a8110d006956d89a"
+   },
+   {
+    "path": "content/content9/en.w3strings",
+    "orig_md5": "e1091e8e619728174c2b1ab3cf21b781",
+    "new_md5": "92e8519943559bac91c959c3e6610f29"
+   },
+   {
+    "path": "content/patch1/en.w3strings",
+    "orig_md5": "e03397a123dee949e18945381feadb3f",
+    "new_md5": "1240f5d4095e7c03e4f5da80c7ca1d14"
+   }
+  ],
+  "stats": {
+   "ua": 96912,
+   "missing_in_ua": 63,
+   "unknown_input_tag": 28,
+   "label": 2
+  },
+  "font_mod": "mods/mod0000_UkrFont"
+ },
+ "nextgen": {
+  "files": [
+   {
+    "path": "content/content0/en.w3strings",
+    "orig_md5": "4fcc5a4b1bdb34ac4c633c8854c55cfa",
+    "new_md5": "79f1b434ec838be655327359fb4b5f18"
+   },
+   {
+    "path": "content/content1/en.w3strings",
+    "orig_md5": "bef4775e7597910d82bb2c276de77327",
+    "new_md5": "29eff435ade11171df4a947d60d35b62"
+   },
+   {
+    "path": "content/content10/en.w3strings",
+    "orig_md5": "f2ffefdcfec985cd4fc749bc9d711a24",
+    "new_md5": "1cc49525a4125b27f99b6e0d2059acab"
+   },
+   {
+    "path": "content/content11/en.w3strings",
+    "orig_md5": "27ea9e355b507e4bd60fa612c8484c8d",
+    "new_md5": "9f4ef8007717bb05fcbb60b52b3054ba"
+   },
+   {
+    "path": "content/content12/en.w3strings",
+    "orig_md5": "3ecf7606f8a9d313a80aa0f1f3706aab",
+    "new_md5": "2d81c61571cc1f77488f02494154ce03"
+   },
+   {
+    "path": "content/content2/en.w3strings",
+    "orig_md5": "6fb73abe0eef912601ca0afec5daf54c",
+    "new_md5": "fb789edcbdabe033b9bf999c63bd3c9f"
+   },
+   {
+    "path": "content/content3/en.w3strings",
+    "orig_md5": "0082285f40a544e3d9be4e24f92731a2",
+    "new_md5": "5c1698efd619c5e4679b022c0c1de621"
+   },
+   {
+    "path": "content/content4/en.w3strings",
+    "orig_md5": "5704ec672ef59105e1db0c0fb8248741",
+    "new_md5": "43afbc68dabe62a082d6ed4ca523c276"
+   },
+   {
+    "path": "content/content5/en.w3strings",
+    "orig_md5": "6b475771d9f73228a2392b4a9275f1b5",
+    "new_md5": "5c8e803e49b074778bff74477621dca6"
+   },
+   {
+    "path": "content/content6/en.w3strings",
+    "orig_md5": "c59df593e25dfa234c1015497138b496",
+    "new_md5": "2141cbcb95f242bf2ae631385619eb3a"
+   },
+   {
+    "path": "content/content7/en.w3strings",
+    "orig_md5": "3480687fc6c1ff4374e287aef5679018",
+    "new_md5": "090510044f61b9d57b6ae71577fa86f4"
+   },
+   {
+    "path": "content/content8/en.w3strings",
+    "orig_md5": "d92582c71f467371d72e7c432a4f1565",
+    "new_md5": "d1be46606f1c54037dd4d00863bf8dde"
+   },
+   {
+    "path": "content/content9/en.w3strings",
+    "orig_md5": "9db9f03759fc6fbf368ff1155ef99b62",
+    "new_md5": "4a45f33af09984cff460f665a161944b"
+   },
+   {
+    "path": "dlc/bob/content/en.w3strings",
+    "orig_md5": "b39bfa32f46d30a833c133278bbfab29",
+    "new_md5": "6591e243daa20087a56757d7a0edb474"
+   },
+   {
+    "path": "dlc/dlc1/content/en.w3strings",
+    "orig_md5": "a27cfd84c0121b15566ed323f8ce47e3",
+    "new_md5": "dc2c599634587695e02cf0b3ea7ae326"
+   },
+   {
+    "path": "dlc/dlc10/content/en.w3strings",
+    "orig_md5": "a45d2e39bf4d2862388d34f223427398",
+    "new_md5": "b1005f3f5e67795fddb4cbe3d1a9a783"
+   },
+   {
+    "path": "dlc/dlc11/content/en.w3strings",
+    "orig_md5": "3fa423c20583e9e656a4cc7013f834ac",
+    "new_md5": "ea9ce728806e8b63ac735a8cecca0793"
+   },
+   {
+    "path": "dlc/dlc12/content/en.w3strings",
+    "orig_md5": "79f931104085306130a15b5ecf6facf9",
+    "new_md5": "1e699d66ef2a09b996ed1a5ec9c50dc0"
+   },
+   {
+    "path": "dlc/dlc13/content/en.w3strings",
+    "orig_md5": "562f97737729692c8771628980193919",
+    "new_md5": "403eaf0a1c16a86f16039886f73a44f7"
+   },
+   {
+    "path": "dlc/dlc14/content/en.w3strings",
+    "orig_md5": "51dbf7672e06a37808d361f924a910aa",
+    "new_md5": "9b30d0cfab197c9c167d697778606ec4"
+   },
+   {
+    "path": "dlc/dlc15/content/en.w3strings",
+    "orig_md5": "f0152a4efc212a9b7415b57235fe0cf7",
+    "new_md5": "52eee2b8b862f018a1d848ce6b25a121"
+   },
+   {
+    "path": "dlc/dlc16/content/en.w3strings",
+    "orig_md5": "e01d731b57bde19fb96ad6f64e6d8bbf",
+    "new_md5": "116334579b33110cb38d5da1616f5fbf"
+   },
+   {
+    "path": "dlc/dlc17/content/en.w3strings",
+    "orig_md5": "7df6a8df2049ee5c803790a25c857359",
+    "new_md5": "970a24a487540ff6118f0243ce6e169a"
+   },
+   {
+    "path": "dlc/dlc18/content/en.w3strings",
+    "orig_md5": "7df6a8df2049ee5c803790a25c857359",
+    "new_md5": "970a24a487540ff6118f0243ce6e169a"
+   },
+   {
+    "path": "dlc/dlc2/content/en.w3strings",
+    "orig_md5": "5d28ba7fa57635a30d2ee7bc89ab0c10",
+    "new_md5": "a818e39cf7b4bbc3b1d649f17ac8609b"
+   },
+   {
+    "path": "dlc/dlc20/content/en.w3strings",
+    "orig_md5": "7df6a8df2049ee5c803790a25c857359",
+    "new_md5": "970a24a487540ff6118f0243ce6e169a"
+   },
+   {
+    "path": "dlc/dlc3/content/en.w3strings",
+    "orig_md5": "5e83b135ef6adba99e2d7b8219ed9620",
+    "new_md5": "3f66ec94c31b9f6f65d05653ecc1ff2d"
+   },
+   {
+    "path": "dlc/dlc4/content/en.w3strings",
+    "orig_md5": "d3966b1fe7bcd2dc6e98c8837a1a6474",
+    "new_md5": "84e5412509de9aae8c022066630c8207"
+   },
+   {
+    "path": "dlc/dlc5/content/en.w3strings",
+    "orig_md5": "a7fcfcd5a739ce19b375b085ee771451",
+    "new_md5": "8d8cab7cb19c26c020240fea81522dfd"
+   },
+   {
+    "path": "dlc/dlc6/content/en.w3strings",
+    "orig_md5": "c1343c07a31c47b416a03ebfda2925fc",
+    "new_md5": "15c7808564b864c467c2e935611e8ffa"
+   },
+   {
+    "path": "dlc/dlc7/content/en.w3strings",
+    "orig_md5": "b24099d8477809cdf05010ea212d0848",
+    "new_md5": "e37a07b81fc6114a3148400c7834afa0"
+   },
+   {
+    "path": "dlc/dlc8/content/en.w3strings",
+    "orig_md5": "c102739a089b61976ff86faed9522999",
+    "new_md5": "a3e3fb61c52a7e17b1847617a768406d"
+   },
+   {
+    "path": "dlc/dlc9/content/en.w3strings",
+    "orig_md5": "8f0ec22e6295576ff5e38605f8296c9d",
+    "new_md5": "ad92634c7383c07a69e4f568ede05644"
+   },
+   {
+    "path": "dlc/ep1/content/en.w3strings",
+    "orig_md5": "220ad31241d4ee6a532789671a0e517d",
+    "new_md5": "9e981558a9854b068453b64bd97bed40"
+   }
+  ],
+  "stats": {
+   "ua": 97512,
+   "unknown_input_tag": 11,
+   "missing_in_ua": 51,
+   "label": 2
+  },
+  "font_mod": "mods/mod0000_UkrFont"
+ }
+}
