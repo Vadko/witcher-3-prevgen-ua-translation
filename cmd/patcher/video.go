@@ -270,6 +270,16 @@ func fnv1a64(s string) uint64 {
 	return h.Sum64()
 }
 
+var videoTotal, videoCount int
+
+// videoStep: one more video written; the videos take 35..99% of the install.
+func videoStep() {
+	videoCount++
+	if videoTotal > 0 {
+		progress(35+64*videoCount/videoTotal, "Готую відео з українськими субтитрами: %d/%d", videoCount, videoTotal)
+	}
+}
+
 func writeMod(outdir string, items []*videoItem) error {
 	n := len(items)
 	hdrLen := int64(32 + 320*n)
@@ -315,6 +325,7 @@ func writeMod(outdir string, items []*videoItem) error {
 		if _, err := f.WriteAt(data, offs[i]); err != nil {
 			return err
 		}
+		videoStep()
 		t := 32 + 320*i
 		copy(toc[t:], latin1(it.path))
 		le.PutUint32(toc[t+276:], uint32(it.size))
@@ -514,6 +525,7 @@ func buildVideoMods(game, payload, mods string) (int, error) {
 		size += it.size + 4096
 	}
 	groups = append(groups, cur)
+	videoTotal, videoCount = len(items), 0
 	for i, g := range groups {
 		if err := writeMod(filepath.Join(mods, fmt.Sprintf("mod0000_UkrVideo%d", i+1), "content"), g); err != nil {
 			return 0, err

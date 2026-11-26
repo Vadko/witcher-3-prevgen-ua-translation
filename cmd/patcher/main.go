@@ -3,6 +3,8 @@
 //
 //	patcher                      install (lbk-launcher runs it from the game root)
 //	patcher /uninstall           uninstall (lbk-launcher passes /uninstall /SILENT /silent)
+//	install.bat / install.sh     wrappers for lbk-launcher: run the patcher with /silent and
+//	                             pass its "[ NN%] ..." progress lines on to the launcher
 //	patcher "D:\game" --force
 //
 // Data lives next to it in _witcher3_ua/payload.
@@ -26,18 +28,30 @@ var modNames = []string{"mod0000_UkrFont", "mod0000_UkrSubs"}
 
 type fileRec struct{ orig, new, rel string }
 
+// silent (/SILENT from lbk-launcher): no "press Enter" prompt.
+// wrapped (/wrapped from install.bat / install.sh): errors go to stderr only, no dialog,
+// because the launcher reads the wrapper's output and shows it itself.
+var silent, wrapped bool
+
 func say(format string, a ...any) { fmt.Printf(format+"\n", a...) }
+
+// progress prints a line that lbk-launcher shows as the install progress: "[ 42%] text".
+func progress(pct int, format string, a ...any) {
+	fmt.Printf("[%3d%%] %s\n", pct, fmt.Sprintf(format, a...))
+}
 
 // fail: message to stderr (and a dialog on Windows when started by the launcher), exit code 1.
 func fail(format string, a ...any) {
 	m := fmt.Sprintf(format, a...)
 	fmt.Fprintln(os.Stderr, m)
-	showError(m)
+	if !wrapped {
+		showError(m)
+	}
 	finish(1)
 }
 
 func finish(code int) {
-	if interactive() {
+	if interactive() && !silent {
 		fmt.Print("\nНатисни Enter, щоб закрити...")
 		bufio.NewReader(os.Stdin).ReadString('\n')
 	}
@@ -113,7 +127,10 @@ func main() {
 			uninstall = true
 		case "--force", "-force", "/force":
 			force = true
-		case "/silent", "-silent", "--silent":
+		case "/silent", "-silent", "--silent", "/verysilent":
+			silent = true
+		case "/wrapped", "--wrapped":
+			wrapped = true
 		default:
 			gameDir = a
 		}
@@ -200,7 +217,8 @@ func main() {
 
 	if uninstall {
 		n := 0
-		for _, f := range list {
+		for i, f := range list {
+			progress(90*(i+1)/len(list), "Відновлюю оригінальні файли: %d/%d", i+1, len(list))
 			if md5File(gp(f.rel)) == f.orig {
 				continue
 			}
@@ -221,6 +239,7 @@ func main() {
 			}
 		}
 		removeVideoMods()
+		progress(100, "Англійська повернута")
 		say("Відновлено файлів: %d. Англійська повернута.", n)
 		left := 0
 		for _, f := range list {
@@ -237,7 +256,11 @@ func main() {
 		// Files of the translation itself; the launcher deletes the installer that is running.
 		if filepath.Base(here) == dataDir && filepath.Dir(here) == gameDir {
 			self := filepath.Base(exe)
-			for _, x := range []string{"patcher.exe", "patcher"} {
+			files := []string{"patcher.exe", "patcher"}
+			if !wrapped { // a running wrapper is removed by itself / the launcher
+				files = append(files, "install.bat", "install.sh")
+			}
+			for _, x := range files {
 				if x != self {
 					os.Remove(filepath.Join(gameDir, x))
 				}
@@ -248,6 +271,7 @@ func main() {
 	}
 
 	// --- the files must be exactly the build the translation was made for ---
+	progress(0, "Перевіряю файли гри (%s)", verName)
 	var todo, bad []fileRec
 	for _, f := range list {
 		switch md5File(gp(f.rel)) {
@@ -276,7 +300,8 @@ func main() {
 	if len(todo) == 0 {
 		say("Текстові файли вже встановлені.")
 	}
-	for _, f := range todo {
+	for i, f := range todo {
+		progress(5+25*(i+1)/len(todo), "Встановлюю текст: %d/%d", i+1, len(todo))
 		if exists(gp(f.rel)) && !exists(bp(f.rel)) {
 			if err := copyFile(gp(f.rel), bp(f.rel)); err != nil {
 				fail("Не вдалося зробити бекап %s: %v", f.rel, err)
@@ -287,6 +312,7 @@ func main() {
 		}
 		say("  %s", f.rel)
 	}
+	progress(32, "Встановлюю шрифт і субтитри")
 	// Font (game's own Cyrillic fonts_ru in place of fonts_en) and .subs subtitles: small mods.
 	for _, m := range modNames {
 		for _, n := range []string{"blob0.bundle", "metadata.store"} {
@@ -303,6 +329,7 @@ func main() {
 		removeVideoMods()
 		say("Не вдалося підготувати відео (%v). Текст і шрифт встановлені, у відео лишаться англійські субтитри.", err)
 	}
+	progress(100, "Готово")
 	say("")
 	say("Готово. Встановлено файлів: %d. Бекап оригіналів: %s", len(todo), backup)
 	say("У грі: Налаштування > Мова > Мова тексту = English (у меню вона вже називається «Українська»).")
