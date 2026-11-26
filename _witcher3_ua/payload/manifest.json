@@ -89,12 +89,12 @@
    {
     "path": "DLC/ep1/content/en.w3strings",
     "orig_md5": "c1d330cbb4080cc96b277869012a0bba",
-    "new_md5": "9e981558a9854b068453b64bd97bed40"
+    "new_md5": "63aa4c4cf990e5a2efe349c107495d1a"
    },
    {
     "path": "content/content0/en.w3strings",
     "orig_md5": "7ec5cb597a520457f4b8390193daa38d",
-    "new_md5": "a88b2a6545e9b8e3a6543b2dadff3e89"
+    "new_md5": "fc3d270b5f065515080d9de42a54883f"
    },
    {
     "path": "content/content1/en.w3strings",
@@ -129,7 +129,7 @@
    {
     "path": "content/content4/en.w3strings",
     "orig_md5": "baecc1ab7ae777344dc04be5c9fa037a",
-    "new_md5": "a71ec62dd8e92e20e8363ba7069304aa"
+    "new_md5": "fa9cfdaa33a7bcdefe625f6a8cbc68d6"
    },
    {
     "path": "content/content5/en.w3strings",
@@ -154,12 +154,12 @@
    {
     "path": "content/content9/en.w3strings",
     "orig_md5": "e1091e8e619728174c2b1ab3cf21b781",
-    "new_md5": "92e8519943559bac91c959c3e6610f29"
+    "new_md5": "e19918a23bd67a400f78d12d3c95c0f6"
    },
    {
     "path": "content/patch1/en.w3strings",
     "orig_md5": "e03397a123dee949e18945381feadb3f",
-    "new_md5": "1240f5d4095e7c03e4f5da80c7ca1d14"
+    "new_md5": "1918093f828897ee3c9c30e188eb7165"
    }
   ],
   "stats": {
@@ -175,7 +175,7 @@
    {
     "path": "content/content0/en.w3strings",
     "orig_md5": "4fcc5a4b1bdb34ac4c633c8854c55cfa",
-    "new_md5": "79f1b434ec838be655327359fb4b5f18"
+    "new_md5": "5d4dd4f5fb2bad1a1a45d92973721144"
    },
    {
     "path": "content/content1/en.w3strings",
@@ -210,7 +210,7 @@
    {
     "path": "content/content4/en.w3strings",
     "orig_md5": "5704ec672ef59105e1db0c0fb8248741",
-    "new_md5": "43afbc68dabe62a082d6ed4ca523c276"
+    "new_md5": "25c912f96158218cdec43369757d5b71"
    },
    {
     "path": "content/content5/en.w3strings",
@@ -235,7 +235,7 @@
    {
     "path": "content/content9/en.w3strings",
     "orig_md5": "9db9f03759fc6fbf368ff1155ef99b62",
-    "new_md5": "4a45f33af09984cff460f665a161944b"
+    "new_md5": "6a6b7417e6e5d2b01d9fe0dddd2c888c"
    },
    {
     "path": "dlc/bob/content/en.w3strings",
@@ -340,7 +340,7 @@
    {
     "path": "dlc/ep1/content/en.w3strings",
     "orig_md5": "220ad31241d4ee6a532789671a0e517d",
-    "new_md5": "9e981558a9854b068453b64bd97bed40"
+    "new_md5": "63aa4c4cf990e5a2efe349c107495d1a"
    }
   ],
   "stats": {
